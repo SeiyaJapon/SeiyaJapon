@@ -1,7 +1,7 @@
 # Hi, I'm Fran 👋
 
-**Software Architect & Senior Backend Engineer** based in Spain 🇪🇸  
-16+ years building backend systems — from scrappy startups to distributed microservices at scale.
+**Software Architect & Full Stack Engineer** based in Spain 🇪🇸  
+16+ years building systems — from scrappy startups to distributed microservices at scale.
 
 ---
 
@@ -15,8 +15,10 @@ Currently working as **Software Architect at Kintai**, where I'm leading the mig
 
 ## 🛠️ Core stack
 
-**Languages:** PHP (Laravel, Symfony) · Go · Node.js (TypeScript) · Python  
+**Languages:** PHP (Laravel, Symfony) · Go · Node.js (JavaScript/TypeScript) · Python  
+**Frontend:** Vue · Flutter · Swift · Blade · Vite · jQuery  
 **Architecture:** DDD · CQRS · Event Sourcing · Hexagonal · Microservices  
+**Patterns:** Repository · Use Case · Factory · Event-Driven · Dependency Injection · Saga · Outbox  
 **Cloud & Infra:** AWS (Lambda, ECS, S3, RDS) · Docker · Kubernetes · Terraform  
 **Data:** PostgreSQL · MySQL · MongoDB · Redis · Elasticsearch  
 **Messaging:** RabbitMQ · NATS · SQS  
@@ -38,11 +40,14 @@ A structured system for working with AI coding assistants (Claude, Copilot, Curs
 ### 🔗 [NodeGateway](https://github.com/SeiyaJapon/NodeGateway)
 API Gateway in **Node.js + TypeScript** with Express — auth middleware, centralized error handling.
 
+### 📄 [cv](https://github.com/SeiyaJapon/cv)
+CV, cover letter and annexes — includes detailed project breakdowns and extra context beyond what fits in a resume.
+
 ---
 
 ## 🏗️ Background
 
-- 🏢 Founded and ran **Freshware** for 7 years — delivered projects across PHP, Python, Flutter, Swift, Vue, and more
+- 🏢 Founded and ran **Freshware** for 7 years — delivered projects across PHP, Python, JavaScript, Flutter, Swift, Vue, Cordova and more
 - 🎓 Computer Science Engineering — **Universitat Jaume I**
 - 🗣️ Spanish & Valencian (native) · English (professional)
 
